@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**itz-saru/itz-saru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Saru**, an aspiring entrepreneur, trader, cybersecurity enthusiast, and esports player.
 
-Here are some ideas to get you started:
+I'm interested in technology, business, gaming, and building things that have real value.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently exploring new skills, working on creative projects, and improving myself every day.
+
+## Tools & Tech
+
+- Learning and exploring technology
+- Cybersecurity and digital safety
+- AI tools and creative workflows
+- Trading and business
+
+## A Bit About Me
+
+- 🎮 Passionate about competitive gaming and esports
+- 💻 Interested in technology and cybersecurity
+- 📈 Learning about trading and financial markets
+- 🚀 Building projects and exploring business opportunities
+- 🎬 Creating digital content
+
